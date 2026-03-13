@@ -1,0 +1,7 @@
+{
+  "name": "Smart Assessment Proof Management System",
+  "description": "A comprehensive MERN-based system for teachers to manage classrooms, assessments, and student photographic/video proof submissions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
